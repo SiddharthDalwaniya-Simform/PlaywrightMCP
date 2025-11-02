@@ -1,0 +1,20 @@
+{
+  "url": "https://www.flipkart.com/",
+  "status": 200,
+  "protocol": "https",
+  "headers": {
+    "server": "nginx",
+    "date": "Sun, 02 Nov 2025 06:07:21 GMT",
+    "content-type": "text/html; charset=utf-8",
+    "transfer-encoding": "chunked",
+    "set-cookie": "T=TI176206363439800175705332472022719900548674305960988040283722620715; Max-Age=31536000; Domain=flipkart.com; Path=/; Expires=Mon, 02 Nov 2026 06:07:21 GMT; Secure; SameSite=None\nSN=VID4C845CEA4D848D682583960D3BB6283.TOK5E55FFA0541C4B37A7192878EC8B3820.1762063641317.LO; Max-Age=31536000; Domain=flipkart.com; Path=/; Expires=Mon, 02 Nov 2026 06:07:21 GMT; HttpOnly\nat=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCIsImtpZCI6IjFkOTYzYzUwLTM0YjctNDA1OC1iMTNmLWY2NDhiODFjYTBkYSJ9.eyJleHAiOjE3NjM3OTE2MzQsImlhdCI6MTc2MjA2MzYzNCwiaXNzIjoia2V2bGFyIiwianRpIjoiNWI4ZmM0OTEtYjgxYy00OTFlLWIzMTMtNGRhYTRmMzAxNWUyIiwidHlwZSI6IkFUIiwiZElkIjoiVEkxNzYyMDYzNjM0Mzk4MDAxNzU3MDUzMzI0NzIwMjI3MTk5MDA1NDg2NzQzMDU5NjA5ODgwNDAyODM3MjI2MjA3MTUiLCJrZXZJZCI6IlZJRDRDODQ1Q0VBNEQ4NDhENjgyNTgzOTYwRDNCQjYyODMiLCJ0SWQiOiJtYXBpIiwidnMiOiJMTyIsInoiOiJIWUQiLCJtIjp0cnVlLCJnZW4iOjR9.IldZIRbhznno8FUsWxuVeVcel-TlXhyzNn37-IfPZWk; Max-Age=31536000; Domain=flipkart.com; Path=/; Expires=Mon, 02 Nov 2026 06:07:21 GMT; HttpOnly\nK-ACTION=null; Max-Age=31536000; Domain=flipkart.com; Path=/; Expires=Mon, 02 Nov 2026 06:07:21 GMT; HttpOnly\nvd=VID4C845CEA4D848D682583960D3BB6283-1762063641317-1.1762063641.1762063641.153507645; Max-Age=31536000; Domain=flipkart.com; Path=/; Expires=Mon, 02 Nov 2026 06:07:21 GMT; HttpOnly",
+    "content-security-policy": "default-src 'self' https://*.flipkart.com https://*.flixcart.com; script-src 'self' 'unsafe-inline' 'unsafe-eval' https://*.flixcart.com https://js-agent.newrelic.com https://bam.nr-data.net https://dpm.demdex.net https://flipkart.d1.sc.omtrdc.net https://www.youtube.com https://s.ytimg.com http://dpm.demdex.net https://smartplugin.youbora.com https://a-fds.youborafds01.com https://www.googletagmanager.com https://maps.googleapis.com blob: 'nonce-11040139965321757778'; style-src 'self' 'unsafe-inline' https://*.flixcart.com; img-src 'self' * data: blob:; media-src 'self' https://*.flixcart.com data: blob: *; font-src 'self' https://*.flixcart.com data:; frame-src 'self' https://*.flipkart.com http://*.flipkart.com https://www.youtube.com https://cdemux.appspot.com blob: fknative://* https://*.flixcart.com https://*.surepass.io; worker-src 'self' https://*.flipkart.com blob:; connect-src 'self' *; base-uri 'self'",
+    "x-request-id": "BR-2522594b-f39e-42e6-abf8-d92b473566ae",
+    "cache-control": "private, no-cache, no-store, must-revalidate, max-age=0",
+    "expires": "Thu, 01 Jan 1970 00:00:00 GMT",
+    "pragma": "no-cache",
+    "last-modified": "Sat, 25 Oct 2025 17:42:58 GMT",
+    "content-encoding": "gzip",
+    "accept-ch": "Sec-CH-UA,Sec-CH-UA-Arch,Sec-CH-UA-Full-Version,Sec-CH-UA-Full-Version-List,Sec-CH-UA-Model,Sec-CH-UA-Platform,Sec-CH-UA-Platform-Version"
+  }
+}

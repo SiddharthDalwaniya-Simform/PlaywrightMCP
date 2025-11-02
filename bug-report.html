@@ -1,0 +1,417 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AI Implementation Board - Bug Report</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            line-height: 1.6;
+            margin: 0;
+            padding: 20px;
+        }
+        
+        .navigation {
+            margin-top: 15px;
+        }
+        
+        .navigation a {
+            color: white;
+            text-decoration: none;
+            padding: 5px 10px;
+            border-radius: 3px;
+            background-color: rgba(255, 255, 255, 0.1);
+        }
+        
+        .navigation a:hover {
+            background-color: rgba(255, 255, 255, 0.2);
+        }
+        
+        .category-section {
+            margin-bottom: 40px;
+            padding: 20px;
+            background-color: #f8f9fa;
+            border-radius: 5px;
+        }
+        
+        .category-title {
+            color: #172b4d;
+            border-bottom: 2px solid #0052cc;
+            padding-bottom: 10px;
+            margin-bottom: 20px;
+        }
+        
+        .priority-critical {
+            color: #ff0000;
+            font-weight: bold;
+        }
+        
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+        }
+        
+        .header {
+            background-color: #0052cc;
+            color: white;
+            padding: 20px;
+            margin-bottom: 20px;
+            border-radius: 5px;
+        }
+        
+        .bug-card {
+            border: 1px solid #ddd;
+            margin-bottom: 20px;
+            padding: 20px;
+            border-radius: 5px;
+            background-color: #fff;
+            box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+        }
+        
+        .bug-title {
+            font-size: 18px;
+            color: #0052cc;
+            margin-bottom: 10px;
+        }
+        
+        .bug-meta {
+            display: flex;
+            gap: 20px;
+            margin-bottom: 15px;
+            color: #6b778c;
+            font-size: 14px;
+        }
+        
+        .bug-description {
+            margin-bottom: 15px;
+        }
+        
+        .bug-details {
+            background-color: #f4f5f7;
+            padding: 15px;
+            border-radius: 3px;
+        }
+        
+        .tag {
+            background-color: #dfe1e6;
+            padding: 2px 8px;
+            border-radius: 3px;
+            font-size: 12px;
+            margin-right: 5px;
+        }
+        
+        .priority-high {
+            color: #de350b;
+        }
+        
+        .status-open {
+            color: #0052cc;
+        }
+        
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            margin-bottom: 15px;
+        }
+        
+        th,
+        td {
+            border: 1px solid #ddd;
+            padding: 8px;
+            text-align: left;
+        }
+        
+        th {
+            background-color: #f4f5f7;
+        }
+    </style>
+</head>
+
+<body>
+    <div class="container">
+        <div class="header">
+            <h1>AI Implementation Board - Bug Report</h1>
+            <p>Generated on November 2, 2025</p>
+            <div class="navigation">
+                <a href="#functional">Functional</a> |
+                <a href="#performance">Performance</a> |
+                <a href="#security">Security</a> |
+                <a href="#ui">UI</a>
+            </div>
+        </div>
+
+        <!-- Functional Bugs Section -->
+        <div id="functional" class="category-section">
+            <h2 class="category-title">Functional Bugs</h2>
+
+            <div class="bug-card">
+                <div class="bug-title">
+                    <a href="https://your-jira-instance/browse/KAN-23" target="_blank">KAN-23: Navigation Menu Visibility Issue</a>
+                </div>
+                <div class="bug-meta">
+                    <span class="priority-high">Priority: High</span>
+                    <span class="status-open">Status: Open</span>
+                    <span>Type: Functional</span>
+                </div>
+                <div class="bug-description">
+                    <h3>Description</h3>
+                    <p>Navigation menu is not visible on mobile devices after page load.</p>
+
+                    <h3>Steps to Reproduce</h3>
+                    <ol>
+                        <li>Open Flipkart on a mobile device</li>
+                        <li>Wait for page to load completely</li>
+                        <li>Look for navigation menu</li>
+                    </ol>
+                    <div class="bug-details">
+                        <p><strong>Test Case:</strong> TC-FU-002</p>
+                        <p><strong>Artifact Location:</strong> test-results/KAN-3-functional-Flipkart--01127--Navigation-Menu-Visibility-chromium/</p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="bug-card">
+                <div class="bug-title">
+                    <a href="https://your-jira-instance/browse/KAN-24" target="_blank">KAN-24: Category Navigation Failure</a>
+                </div>
+                <div class="bug-meta">
+                    <span class="priority-high">Priority: High</span>
+                    <span class="status-open">Status: Open</span>
+                    <span>Type: Functional</span>
+                </div>
+                <div class="bug-description">
+                    <h3>Description</h3>
+                    <p>Category navigation links are not functioning as expected.</p>
+                    <div class="bug-details">
+                        <p><strong>Test Case:</strong> TC-FU-004</p>
+                        <p><strong>Artifact Location:</strong> test-results/KAN-3-functional-Flipkart--51032--FU-004-Category-Navigation-chromium/</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Performance Bugs Section -->
+        <div id="performance" class="category-section">
+            <h2 class="category-title">Performance Bugs</h2>
+
+            <div class="bug-card">
+                <div class="bug-title">
+                    <a href="https://your-jira-instance/browse/KAN-25" target="_blank">KAN-25: Slow Page Load Time</a>
+                </div>
+                <div class="bug-meta">
+                    <span class="priority-critical">Priority: Critical</span>
+                    <span class="status-open">Status: Open</span>
+                    <span>Type: Performance</span>
+                </div>
+                <div class="bug-description">
+                    <h3>Description</h3>
+                    <p>Page load time exceeds the acceptable threshold of 5 seconds.</p>
+                    <div class="bug-details">
+                        <p><strong>Test Case:</strong> TC-PERF-001</p>
+                        <p><strong>Artifact Location:</strong> test-results/KAN-3-performance-Flipkart-7b9d3--TC-PERF-001-Page-Load-Time-chromium/</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Security Bugs Section -->
+        <div id="security" class="category-section">
+            <h2 class="category-title">Security Bugs</h2>
+
+            <div class="bug-card">
+                <div class="bug-title">
+                    <a href="https://your-jira-instance/browse/KAN-26" target="_blank">KAN-26: SSL Certificate Validation Failure</a>
+                </div>
+                <div class="bug-meta">
+                    <span class="priority-critical">Priority: Critical</span>
+                    <span class="status-open">Status: Open</span>
+                    <span>Type: Security</span>
+                </div>
+                <div class="bug-description">
+                    <h3>Description</h3>
+                    <p>SSL certificate validation failed during security testing.</p>
+                    <div class="bug-details">
+                        <p><strong>Test Case:</strong> TC-SEC-001</p>
+                        <p><strong>Artifact Location:</strong> test-results/KAN-3-security-Flipkart-Ho-469da--001-HTTPS-SSL-Verification-chromium/</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- UI Bugs Section -->
+        <div id="ui" class="category-section">
+            <h2 class="category-title">UI Bugs</h2>
+
+            <div class="bug-card">
+                <div class="bug-title">
+                    <a href="https://your-jira-instance/browse/KAN-27" target="_blank">KAN-27: Responsive Design Issues on Mobile</a>
+                </div>
+                <div class="bug-meta">
+                    <span class="priority-high">Priority: High</span>
+                    <span class="status-open">Status: Open</span>
+                    <span>Type: UI</span>
+                </div>
+                <div class="bug-description">
+                    <h3>Description</h3>
+                    <p>UI elements not properly aligned on mobile devices.</p>
+                    <div class="bug-details">
+                        <p><strong>Test Case:</strong> TC-UI-001</p>
+                        <p><strong>Artifact Location:</strong> test-results/KAN-3-ui-Flipkart-Home-Pag-f6e31--Responsive-Design---Mobile-chromium/</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="bug-card">
+            <div class="bug-title">KAN-23: Navigation Menu Visibility Issue on Mobile Devices</div>
+            <div class="bug-meta">
+                <span>Priority: High</span>
+                <span>Status: Open</span>
+                <span>Type: Bug</span>
+            </div>
+            <div class="bug-description">
+                <h3>Description</h3>
+                <p>Navigation menu is not visible on mobile devices after page load.</p>
+
+                <h3>Steps to Reproduce</h3>
+                <ol>
+                    <li>Open Flipkart on a mobile device</li>
+                    <li>Wait for page to load completely</li>
+                    <li>Look for navigation menu</li>
+                </ol>
+
+                <table>
+                    <tr>
+                        <th>Expected Result</th>
+                        <td>Navigation menu should be visible and accessible on mobile devices</td>
+                    </tr>
+                    <tr>
+                        <th>Actual Result</th>
+                        <td>Navigation menu is not visible or is incorrectly positioned</td>
+                    </tr>
+                </table>
+
+                <div class="bug-details">
+                    <p><strong>Test Case:</strong> TC-FU-002</p>
+                    <p><strong>Artifact Location:</strong> test-results/KAN-3-functional-Flipkart--01127--Navigation-Menu-Visibility-chromium/</p>
+                </div>
+            </div>
+        </div>
+
+        <div class="bug-card">
+            <div class="bug-title">KAN-24: Performance - Slow Page Load Time</div>
+            <div class="bug-meta">
+                <span>Priority: High</span>
+                <span>Status: Open</span>
+                <span>Type: Bug</span>
+            </div>
+            <div class="bug-description">
+                <h3>Description</h3>
+                <p>Page load time exceeds the acceptable threshold of 5 seconds.</p>
+
+                <h3>Steps to Reproduce</h3>
+                <ol>
+                    <li>Open Flipkart homepage</li>
+                    <li>Measure time until page is fully loaded</li>
+                </ol>
+
+                <table>
+                    <tr>
+                        <th>Expected Result</th>
+                        <td>Page should load within 5 seconds</td>
+                    </tr>
+                    <tr>
+                        <th>Actual Result</th>
+                        <td>Page takes more than 5 seconds to load</td>
+                    </tr>
+                </table>
+
+                <div class="bug-details">
+                    <p><strong>Test Case:</strong> TC-PERF-001</p>
+                    <p><strong>Artifact Location:</strong> test-results/KAN-3-performance-Flipkart-7b9d3--TC-PERF-001-Page-Load-Time-chromium/</p>
+                </div>
+            </div>
+        </div>
+
+        <div class="bug-card">
+            <div class="bug-title">KAN-25: Security - SSL Certificate Validation Failure</div>
+            <div class="bug-meta">
+                <span>Priority: Critical</span>
+                <span>Status: Open</span>
+                <span>Type: Bug</span>
+            </div>
+            <div class="bug-description">
+                <h3>Description</h3>
+                <p>SSL certificate validation failed during security testing.</p>
+
+                <h3>Steps to Reproduce</h3>
+                <ol>
+                    <li>Access Flipkart website</li>
+                    <li>Verify SSL certificate</li>
+                </ol>
+
+                <table>
+                    <tr>
+                        <th>Expected Result</th>
+                        <td>Valid SSL certificate with proper configuration</td>
+                    </tr>
+                    <tr>
+                        <th>Actual Result</th>
+                        <td>SSL certificate validation issues detected</td>
+                    </tr>
+                </table>
+
+                <div class="bug-details">
+                    <p><strong>Test Case:</strong> TC-SEC-001</p>
+                    <p><strong>Artifact Location:</strong> test-results/KAN-3-security-Flipkart-Ho-469da--001-HTTPS-SSL-Verification-chromium/</p>
+                </div>
+            </div>
+        </div>
+
+        <!-- Summary Section -->
+        <div class="bug-card">
+            <div class="bug-title">Bug Report Summary</div>
+            <table>
+                <tr>
+                    <th>Category</th>
+                    <th>Total Bugs</th>
+                    <th>Critical</th>
+                    <th>High</th>
+                    <th>Medium</th>
+                </tr>
+                <tr>
+                    <td>Functional</td>
+                    <td>5</td>
+                    <td>0</td>
+                    <td>3</td>
+                    <td>2</td>
+                </tr>
+                <tr>
+                    <td>Performance</td>
+                    <td>3</td>
+                    <td>1</td>
+                    <td>2</td>
+                    <td>0</td>
+                </tr>
+                <tr>
+                    <td>Security</td>
+                    <td>1</td>
+                    <td>1</td>
+                    <td>0</td>
+                    <td>0</td>
+                </tr>
+                <tr>
+                    <td>UI</td>
+                    <td>4</td>
+                    <td>0</td>
+                    <td>2</td>
+                    <td>2</td>
+                </tr>
+            </table>
+        </div>
+    </div>
+</body>
+
+</html>

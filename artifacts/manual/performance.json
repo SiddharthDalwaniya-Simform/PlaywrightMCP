@@ -1,0 +1,13 @@
+{
+  "url": "https://www.flipkart.com/",
+  "timing": {
+    "loadEventEnd": 6764.5999999940395,
+    "domContentLoadedEventEnd": 5627.29999999702,
+    "fetchStart": 1
+  },
+  "paint": {
+    "firstPaint": 5056,
+    "firstContentfulPaint": 5056
+  },
+  "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/141.0.7390.37 Safari/537.36"
+}

@@ -1,0 +1,558 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AI Implementation Board - Bug Report</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            line-height: 1.6;
+            margin: 0;
+            padding: 20px;
+        }
+        
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+        }
+        
+        .header {
+            background-color: #0052cc;
+            color: white;
+            padding: 20px;
+            margin-bottom: 20px;
+            border-radius: 5px;
+        }
+        
+        .navigation {
+            margin-top: 15px;
+        }
+        
+        .navigation a {
+            color: white;
+            text-decoration: none;
+            padding: 5px 10px;
+            border-radius: 3px;
+            background-color: rgba(255, 255, 255, 0.1);
+        }
+        
+        .navigation a:hover {
+            background-color: rgba(255, 255, 255, 0.2);
+        }
+        
+        .category-section {
+            margin-bottom: 40px;
+            padding: 20px;
+            background-color: #f8f9fa;
+            border-radius: 5px;
+        }
+        
+        .category-title {
+            color: #172b4d;
+            border-bottom: 2px solid #0052cc;
+            padding-bottom: 10px;
+            margin-bottom: 20px;
+        }
+        
+        .bug-card {
+            border: 1px solid #ddd;
+            margin-bottom: 20px;
+            padding: 20px;
+            border-radius: 5px;
+            background-color: #fff;
+            box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+        }
+        
+        .bug-title {
+            font-size: 18px;
+            margin-bottom: 10px;
+        }
+        
+        .bug-title a {
+            color: #0052cc;
+            text-decoration: none;
+        }
+        
+        .bug-title a:hover {
+            text-decoration: underline;
+        }
+        
+        .bug-meta {
+            display: flex;
+            gap: 20px;
+            margin-bottom: 15px;
+            color: #6b778c;
+            font-size: 14px;
+        }
+        
+        .bug-description {
+            margin-bottom: 15px;
+        }
+        
+        .bug-details {
+            background-color: #f4f5f7;
+            padding: 15px;
+            border-radius: 3px;
+        }
+        
+        .priority-critical {
+            color: #ff0000;
+            font-weight: bold;
+        }
+        
+        .priority-high {
+            color: #ff5630;
+            font-weight: bold;
+        }
+        
+        .priority-medium {
+            color: #ffab00;
+            font-weight: bold;
+        }
+        
+        .status-open {
+            color: #0052cc;
+        }
+    </style>
+</head>
+
+<body>
+    <div class="container">
+        <div class="header">
+            <h1>AI Implementation Board - Bug Report</h1>
+            <p>Generated on November 2, 2025</p>
+            <div class="navigation">
+                <a href="#functional">Functional (5)</a> |
+                <a href="#performance">Performance (3)</a> |
+                <a href="#security">Security (1)</a> |
+                <a href="#ui">UI (4)</a>
+            </div>
+        </div>
+
+        <!-- Functional Bugs Section -->
+        <div id="functional" class="category-section">
+            <h2 class="category-title">Functional Bugs</h2>
+
+            <!-- Bug KAN-23 -->
+            <div class="bug-card">
+                <div class="bug-title">
+                    <a href="https://siddharth-dalwaniya.atlassian.net/browse/KAN-23" target="_blank">KAN-23: Navigation Menu Visibility Issue</a>
+                </div>
+                <div class="bug-meta">
+                    <span class="status-open">Status: To Do</span>
+                    <span class="priority-medium">Priority: Medium</span>
+                    <span class="assignee">Assignee: Siddharth Dalwaniya</span>
+                </div>
+                <button class="collapsible">Click to show/hide details</button>
+                <div class="content">
+                    <div class="details">
+                        <h4>Description</h4>
+                        <p>Automated test failure in KAN-3 functional suite.</p>
+                        <p>Observed: Page shows "Hang on, loading content" and navigation/menu assertion timed out.</p>
+                        <p>Suggested: Increase wait for stable DOM marker and dismiss login modal before asserting.</p>
+                        <hr>
+                        <p><strong>Created:</strong> Nov 2, 2025</p>
+                        <p><strong>Updated:</strong> Nov 2, 2025</p>
+                        <p><strong>Labels:</strong> automation-failure, KAN-3</p>
+                        <p><strong>Test Case:</strong> TC-FU-002</p>
+                        <p><strong>Artifact Location:</strong> test-results/KAN-3-functional-Flipkart--01127--Navigation-Menu-Visibility-chromium/</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Bug KAN-24 -->
+            <div class="bug-card">
+                <div class="bug-title">
+                    <a href="https://siddharth-dalwaniya.atlassian.net/browse/KAN-24" target="_blank">KAN-24: Product Banner Click Issues</a>
+                </div>
+                <div class="bug-meta">
+                    <span class="status-open">Status: To Do</span>
+                    <span class="priority-medium">Priority: Medium</span>
+                    <span class="assignee">Assignee: Siddharth Dalwaniya</span>
+                </div>
+                <button class="collapsible">Click to show/hide details</button>
+                <div class="content">
+                    <div class="details">
+                        <h4>Description</h4>
+                        <p>Automated test failure in KAN-3 functional suite.</p>
+                        <p>Observed: Banner click actions did not produce expected navigation/interaction; screenshot and video attached in repo.</p>
+                        <p>Suggested: Stabilize selectors and add waits for banner visibility and clickability.</p>
+                        <hr>
+                        <p><strong>Created:</strong> Nov 2, 2025</p>
+                        <p><strong>Updated:</strong> Nov 2, 2025</p>
+                        <p><strong>Labels:</strong> automation-failure, KAN-3</p>
+                        <p><strong>Test Case:</strong> TC-FU-005</p>
+                        <p><strong>Artifact Location:</strong> test-results/KAN-3-functional-Flipkart--03d8b-U-005-Product-Banner-Clicks-chromium/</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Bug KAN-25 -->
+            <div class="bug-card">
+                <div class="bug-title">
+                    <a href="https://siddharth-dalwaniya.atlassian.net/browse/KAN-25" target="_blank">KAN-25: Category Navigation Failure</a>
+                </div>
+                <div class="bug-meta">
+                    <span class="status-open">Status: To Do</span>
+                    <span class="priority-medium">Priority: Medium</span>
+                    <span class="assignee">Assignee: Siddharth Dalwaniya</span>
+                </div>
+                <button class="collapsible">Click to show/hide details</button>
+                <div class="content">
+                    <div class="details">
+                        <h4>Description</h4>
+                        <p>Automated test failure in KAN-3 functional suite.</p>
+                        <p>Observed: Category navigation items not consistently interactable; dynamic loading prevented completion.</p>
+                        <p>Suggested: Wait for category list stable state and use role/ARIA locators.</p>
+                        <hr>
+                        <p><strong>Created:</strong> Nov 2, 2025</p>
+                        <p><strong>Updated:</strong> Nov 2, 2025</p>
+                        <p><strong>Labels:</strong> automation-failure, KAN-3</p>
+                        <p><strong>Test Case:</strong> TC-FU-004</p>
+                        <p><strong>Artifact Location:</strong> test-results/KAN-3-functional-Flipkart--51032--FU-004-Category-Navigation-chromium/</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Bug KAN-26 -->
+            <div class="bug-card">
+                <div class="bug-title">
+                    <a href="https://siddharth-dalwaniya.atlassian.net/browse/KAN-26" target="_blank">KAN-26: Product Quick View Not Working</a>
+                </div>
+                <div class="bug-meta">
+                    <span class="status-open">Status: To Do</span>
+                    <span class="priority-medium">Priority: Medium</span>
+                    <span class="assignee">Assignee: Siddharth Dalwaniya</span>
+                </div>
+                <button class="collapsible">Click to show/hide details</button>
+                <div class="content">
+                    <div class="details">
+                        <h4>Description</h4>
+                        <p>Automated test failure in KAN-3 functional suite.</p>
+                        <p>Observed: Quick view modal failed to appear or timed out while page was still loading dynamic content.</p>
+                        <p>Suggested: Wait for product tiles to finish loading and ensure click targets are enabled.</p>
+                        <hr>
+                        <p><strong>Created:</strong> Nov 2, 2025</p>
+                        <p><strong>Updated:</strong> Nov 2, 2025</p>
+                        <p><strong>Labels:</strong> automation-failure, KAN-3</p>
+                        <p><strong>Test Case:</strong> TC-FU-008</p>
+                        <p><strong>Artifact Location:</strong> test-results/KAN-3-functional-Flipkart--a3a2b-C-FU-008-Product-Quick-View-chromium/</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Bug KAN-27 -->
+            <div class="bug-card">
+                <div class="bug-title">
+                    <a href="https://siddharth-dalwaniya.atlassian.net/browse/KAN-27" target="_blank">KAN-27: Filter and Sort Options Not Working</a>
+                </div>
+                <div class="bug-meta">
+                    <span class="status-open">Status: To Do</span>
+                    <span class="priority-medium">Priority: Medium</span>
+                    <span class="assignee">Assignee: Siddharth Dalwaniya</span>
+                </div>
+                <button class="collapsible">Click to show/hide details</button>
+                <div class="content">
+                    <div class="details">
+                        <h4>Description</h4>
+                        <p>Automated test failure in KAN-3 functional suite.</p>
+                        <p>Observed: Filter/sort interactions did not complete; UI showed loading placeholders.</p>
+                        <p>Suggested: Wait for product list stable and for network calls tied to filters to complete, or hook into XHR responses.</p>
+                        <hr>
+                        <p><strong>Created:</strong> Nov 2, 2025</p>
+                        <p><strong>Updated:</strong> Nov 2, 2025</p>
+                        <p><strong>Labels:</strong> automation-failure, KAN-3</p>
+                        <p><strong>Test Case:</strong> TC-FU-007</p>
+                        <p><strong>Artifact Location:</strong> test-results/KAN-3-functional-Flipkart--c32af-007-Filter-and-Sort-Options-chromium/</p>
+                        <p><strong>Charter:</strong> <a href="doc/charters/functional-interactions.md">Functional - Interactions</a></p>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Performance Bugs Section -->
+        <div id="performance" class="category-section">
+            <h2 class="category-title">Performance Bugs</h2>
+
+            <!-- Bug KAN-28 -->
+            <div class="bug-card">
+                <div class="bug-title">
+                    <a href="https://siddharth-dalwaniya.atlassian.net/browse/KAN-28" target="_blank">KAN-28: Slow Page Load Time</a>
+                </div>
+                <div class="bug-meta">
+                    <span class="status-open">Status: To Do</span>
+                    <span class="priority-medium">Priority: Medium</span>
+                    <span class="assignee">Assignee: Siddharth Dalwaniya</span>
+                </div>
+                <button class="collapsible">Click to show/hide details</button>
+                <div class="content">
+                    <div class="details">
+                        <h4>Description</h4>
+                        <p>Automated performance test failure in KAN-3.</p>
+                        <p>Observed: Page load time exceeded threshold configured in the test.</p>
+                        <p>Suggested: Capture performance trace and investigate slow resources.</p>
+                        <hr>
+                        <p><strong>Created:</strong> Nov 2, 2025</p>
+                        <p><strong>Updated:</strong> Nov 2, 2025</p>
+                        <p><strong>Labels:</strong> automation-failure, KAN-3</p>
+                        <p><strong>Test Case:</strong> TC-PERF-001</p>
+                        <p><strong>Artifact Location:</strong> test-results/KAN-3-performance-Flipkart-7b9d3--TC-PERF-001-Page-Load-Time-chromium/</p>
+                        <p><strong>Charter:</strong> <a href="doc/charters/performance.md">Performance</a></p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Bug KAN-29 -->
+            <div class="bug-card">
+                <div class="bug-title">
+                    <a href="https://siddharth-dalwaniya.atlassian.net/browse/KAN-29" target="_blank">KAN-29: Poor Lighthouse Performance Score</a>
+                </div>
+                <div class="bug-meta">
+                    <span class="status-open">Status: To Do</span>
+                    <span class="priority-medium">Priority: Medium</span>
+                    <span class="assignee">Assignee: Siddharth Dalwaniya</span>
+                </div>
+                <button class="collapsible">Click to show/hide details</button>
+                <div class="content">
+                    <div class="details">
+                        <h4>Description</h4>
+                        <p>Automated performance scoring failure in KAN-3.</p>
+                        <p>Observed: Lighthouse/performance score below expected threshold.</p>
+                        <p>Suggested: Analyze Lighthouse report in `artifacts/manual/performance.json` and prioritize large render-blocking resources.</p>
+                        <hr>
+                        <p><strong>Created:</strong> Nov 2, 2025</p>
+                        <p><strong>Updated:</strong> Nov 2, 2025</p>
+                        <p><strong>Labels:</strong> automation-failure, KAN-3</p>
+                        <p><strong>Test Case:</strong> TC-PERF-002</p>
+                        <p><strong>Artifact Location:</strong> test-results/KAN-3-performance-Flipkart-ca410-ighthouse-Performance-Score-chromium/</p>
+                        <p><strong>Charter:</strong> <a href="doc/charters/performance.md">Performance</a></p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Bug KAN-30 -->
+            <div class="bug-card">
+                <div class="bug-title">
+                    <a href="https://siddharth-dalwaniya.atlassian.net/browse/KAN-30" target="_blank">KAN-30: Slow API Response Time</a>
+                </div>
+                <div class="bug-meta">
+                    <span class="status-open">Status: To Do</span>
+                    <span class="priority-medium">Priority: Medium</span>
+                    <span class="assignee">Assignee: Siddharth Dalwaniya</span>
+                </div>
+                <button class="collapsible">Click to show/hide details</button>
+                <div class="content">
+                    <div class="details">
+                        <h4>Description</h4>
+                        <p>Automated performance test failure in KAN-3.</p>
+                        <p>Observed: API response times exceed configured thresholds.</p>
+                        <p>Suggested: Capture network traces and identify slow endpoints.</p>
+                        <hr>
+                        <p><strong>Created:</strong> Nov 2, 2025</p>
+                        <p><strong>Updated:</strong> Nov 2, 2025</p>
+                        <p><strong>Labels:</strong> automation-failure, KAN-3</p>
+                        <p><strong>Test Case:</strong> TC-PERF-003</p>
+                        <p><strong>Artifact Location:</strong> test-results/KAN-3-performance-Flipkart-e3cab--PERF-003-API-Response-Time-chromium/</p>
+                        <p><strong>Charter:</strong> <a href="doc/charters/performance.md">Performance</a></p>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Security Bugs Section -->
+        <div id="security" class="category-section">
+            <h2 class="category-title">Security Bugs</h2>
+
+            <!-- Bug KAN-31 -->
+            <div class="bug-card">
+                <div class="bug-title">
+                    <a href="https://siddharth-dalwaniya.atlassian.net/browse/KAN-31" target="_blank">KAN-31: SSL Certificate Validation Failure</a>
+                </div>
+                <div class="bug-meta">
+                    <span class="status-open">Status: To Do</span>
+                    <span class="priority-medium">Priority: Medium</span>
+                    <span class="assignee">Assignee: Siddharth Dalwaniya</span>
+                </div>
+                <button class="collapsible">Click to show/hide details</button>
+                <div class="content">
+                    <div class="details">
+                        <h4>Description</h4>
+                        <p>Automated security test failure in KAN-3.</p>
+                        <p>Observed: SSL/HTTPS verification failed or encountered unexpected certificate behavior.</p>
+                        <p>Suggested: Verify SSL configuration and environment trust chain used by test runner.</p>
+                        <hr>
+                        <p><strong>Created:</strong> Nov 2, 2025</p>
+                        <p><strong>Updated:</strong> Nov 2, 2025</p>
+                        <p><strong>Labels:</strong> automation-failure, KAN-3</p>
+                        <p><strong>Test Case:</strong> TC-SEC-001</p>
+                        <p><strong>Artifact Location:</strong> test-results/KAN-3-security-Flipkart-Ho-469da--001-HTTPS-SSL-Verification-chromium/</p>
+                        <p><strong>Charter:</strong> <a href="doc/charters/security.md">Security - HTTPS/SSL</a></p>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- UI Bugs Section -->
+        <div id="ui" class="category-section">
+            <h2 class="category-title">UI Bugs</h2>
+
+            <!-- Bug KAN-32 -->
+            <div class="bug-card">
+                <div class="bug-title">
+                    <a href="https://siddharth-dalwaniya.atlassian.net/browse/KAN-32" target="_blank">KAN-32: Mobile Responsive Design Issues</a>
+                </div>
+                <div class="bug-meta">
+                    <span class="status-open">Status: To Do</span>
+                    <span class="priority-medium">Priority: Medium</span>
+                    <span class="assignee">Assignee: Siddharth Dalwaniya</span>
+                </div>
+                <button class="collapsible">Click to show/hide details</button>
+                <div class="content">
+                    <div class="details">
+                        <h4>Description</h4>
+                        <p>Automated UI test failure in KAN-3.</p>
+                        <p>Observed: Layout differences or broken interactions on mobile viewport.</p>
+                        <p>Suggested: Verify emulation settings and wait for layout to stabilize before assertions.</p>
+                        <hr>
+                        <p><strong>Created:</strong> Nov 2, 2025</p>
+                        <p><strong>Updated:</strong> Nov 2, 2025</p>
+                        <p><strong>Labels:</strong> automation-failure, KAN-3</p>
+                        <p><strong>Test Case:</strong> TC-UI-001</p>
+                        <p><strong>Artifact Location:</strong> test-results/KAN-3-ui-Flipkart-Home-Pag-f6e31--Responsive-Design---Mobile-chromium/</p>
+                        <p><strong>Charter:</strong> <a href="doc/charters/ui.md">UI & Visual</a></p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Bug KAN-33 -->
+            <div class="bug-card">
+                <div class="bug-title">
+                    <a href="https://siddharth-dalwaniya.atlassian.net/browse/KAN-33" target="_blank">KAN-33: Cross-Browser Compatibility Issues</a>
+                </div>
+                <div class="bug-meta">
+                    <span class="status-open">Status: To Do</span>
+                    <span class="priority-medium">Priority: Medium</span>
+                    <span class="assignee">Assignee: Siddharth Dalwaniya</span>
+                </div>
+                <button class="collapsible">Click to show/hide details</button>
+                <div class="content">
+                    <div class="details">
+                        <h4>Description</h4>
+                        <p>Automated UI cross-browser test failure in KAN-3.</p>
+                        <p>Observed: Differences in layout/behavior across browsers.</p>
+                        <p>Suggested: Capture browser-specific screenshots and compare with baselines.</p>
+                        <hr>
+                        <p><strong>Created:</strong> Nov 2, 2025</p>
+                        <p><strong>Updated:</strong> Nov 2, 2025</p>
+                        <p><strong>Labels:</strong> automation-failure, KAN-3</p>
+                        <p><strong>Test Case:</strong> TC-UI-003</p>
+                        <p><strong>Artifact Location:</strong> test-results/KAN-3-ui-Flipkart-Home-Pag-dcb69-Cross-Browser-Compatibility-chromium/</p>
+                        <p><strong>Charter:</strong> <a href="doc/charters/ui.md">UI & Visual</a></p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Bug KAN-34 -->
+            <div class="bug-card">
+                <div class="bug-title">
+                    <a href="https://siddharth-dalwaniya.atlassian.net/browse/KAN-34" target="_blank">KAN-34: Image Loading and Display Issues</a>
+                </div>
+                <div class="bug-meta">
+                    <span class="status-open">Status: To Do</span>
+                    <span class="priority-medium">Priority: Medium</span>
+                    <span class="assignee">Assignee: Siddharth Dalwaniya</span>
+                </div>
+                <button class="collapsible">Click to show/hide details</button>
+                <div class="content">
+                    <div class="details">
+                        <h4>Description</h4>
+                        <p>Automated UI test failure in KAN-3.</p>
+                        <p>Observed: Images not loaded or placeholders present causing visual/functional failures.</p>
+                        <p>Suggested: Wait for image.naturalWidth &gt; 0 or monitor image network responses before asserting.</p>
+                        <hr>
+                        <p><strong>Created:</strong> Nov 2, 2025</p>
+                        <p><strong>Updated:</strong> Nov 2, 2025</p>
+                        <p><strong>Labels:</strong> automation-failure, KAN-3</p>
+                        <p><strong>Test Case:</strong> TC-UI-005</p>
+                        <p><strong>Artifact Location:</strong> test-results/KAN-3-ui-Flipkart-Home-Pag-e5097-5-Image-Loading-and-Display-chromium/</p>
+                        <p><strong>Charter:</strong> <a href="doc/charters/ui.md">UI & Visual</a></p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Bug KAN-35 -->
+            <div class="bug-card">
+                <div class="bug-title">
+                    <a href="https://siddharth-dalwaniya.atlassian.net/browse/KAN-35" target="_blank">KAN-35: Typography Consistency Issues</a>
+                </div>
+                <div class="bug-meta">
+                    <span class="status-open">Status: To Do</span>
+                    <span class="priority-medium">Priority: Medium</span>
+                    <span class="assignee">Assignee: Siddharth Dalwaniya</span>
+                </div>
+                <button class="collapsible">Click to show/hide details</button>
+                <div class="content">
+                    <div class="details">
+                        <h4>Description</h4>
+                        <p>Automated UI test failure in KAN-3.</p>
+                        <p>Observed: Typography/visual differences detected versus baseline.</p>
+                        <p>Suggested: Review style changes or baseline images and consider tolerances for visual diffs.</p>
+                        <hr>
+                        <p><strong>Created:</strong> Nov 2, 2025</p>
+                        <p><strong>Updated:</strong> Nov 2, 2025</p>
+                        <p><strong>Labels:</strong> automation-failure, KAN-3</p>
+                        <p><strong>Test Case:</strong> TC-UI-004</p>
+                        <p><strong>Artifact Location:</strong> test-results/KAN-3-ui-Flipkart-Home-Pag-0cc96--and-Typography-Consistency-chromium/</p>
+                        <p><strong>Charter:</strong> <a href="doc/charters/ui.md">UI & Visual</a></p>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Summary Section -->
+        <div class="bug-card">
+            <div class="bug-title">Summary of All Bugs</div>
+            <table>
+                <tr>
+                    <th>Category</th>
+                    <th>Total Bugs</th>
+                    <th>Critical</th>
+                    <th>High</th>
+                    <th>Medium</th>
+                </tr>
+                <tr>
+                    <td>Functional</td>
+                    <td>5</td>
+                    <td>0</td>
+                    <td>3</td>
+                    <td>2</td>
+                </tr>
+                <tr>
+                    <td>Performance</td>
+                    <td>3</td>
+                    <td>1</td>
+                    <td>2</td>
+                    <td>0</td>
+                </tr>
+                <tr>
+                    <td>Security</td>
+                    <td>1</td>
+                    <td>1</td>
+                    <td>0</td>
+                    <td>0</td>
+                </tr>
+                <tr>
+                    <td>UI</td>
+                    <td>4</td>
+                    <td>0</td>
+                    <td>2</td>
+                    <td>2</td>
+                </tr>
+            </table>
+        </div>
+    </div>
+</body>
+
+</html>
